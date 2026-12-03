@@ -28,8 +28,10 @@ If you are using Bokun test environment, then set this to `"https://%s.bokuntest
 
 3. App credentials. They can be found on the bottom of your app dashboard in the Bokun Partners site.
 
-    * `app.apiKey = bb5d27dda5a24c4eaf8263ac5a5054f8`
-    * `app.secretKey = 834404ae8e22453e967adcc6d6f95d93`
+    * `app.apiKey = "YOUR_APP_API_KEY"`
+    * `app.secretKey = "YOUR_APP_SECRET_KEY"`
+
+    You can also leave the file alone and set the `APP_API_KEY` and `APP_SECRET_KEY` environment variables. Don't commit real credentials.
 
 4. App permissions. The access scope that your app will request when a vendor installs.
 
